@@ -1,24 +1,26 @@
 # DareChat
 
-DareChat is being organized as a single repository for the app's frontend, backend, database schema, documentation, and tests.
+DareChat is organized as a single repository for the client, API backend, database schema, documentation, and tests.
 
 ## Repository layout
 
-- `frontend/` — Android/Web client source
-- `backend/` — API server source
-- `database/` — schema, migrations, and seed data
+- `frontend/` — Android/Web client source (to be added from the verified original client)
+- `backend/` — Node.js, Express, TypeScript REST API
+- `database/` — PostgreSQL schema
 - `docs/` — architecture and setup documentation
-- `tests/` — automated tests
+- `tests/` — automated tests (to be added)
 
-## Current status
+## Backend status
 
-This repository currently contains the project scaffold only. The original client source and backend source still need to be added and verified. An APK can help inspect the packaged client, but it does not contain the original backend source code or server-side database.
+The initial backend foundation is now in `backend/`. It includes registration/login, JWT authentication, user profile lookup, one-to-one conversations, message APIs, validation, rate limiting, and a PostgreSQL schema.
 
-## Setup
+See [backend setup instructions](backend/README.md).
 
-1. Add the verified frontend and backend source.
-2. Configure local environment values using `.env.example`.
-3. Apply database migrations using the documented database workflow.
-4. Run the tests before deployment.
+## Important next steps
 
-Never commit real API keys, passwords, database URLs, signing keys, or production secrets.
+1. Configure a PostgreSQL database and private environment variables.
+2. Install dependencies and run the TypeScript build/tests.
+3. Connect the verified frontend to these API routes.
+4. Add email verification, password reset, moderation/reporting, pagination, delivery/read states, real-time messaging, and automated tests before public launch.
+
+Never commit real API keys, passwords, database URLs, signing keys, or production secrets. This backend is an initial foundation and has not yet been deployed or production-validated.
